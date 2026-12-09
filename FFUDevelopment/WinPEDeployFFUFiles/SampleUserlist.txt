@@ -1,0 +1,3 @@
+DOMAIN\RobertSmith
+NEWDOMAIN\PeterMurphy
+NTDS\AEldritch
