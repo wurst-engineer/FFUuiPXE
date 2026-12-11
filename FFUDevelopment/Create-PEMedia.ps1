@@ -175,8 +175,6 @@ function New-PEMedia {
         $ApplyFFUFile = ".\WinPEDeployFFUFiles\ApplyFFU.ps1"
     if (!(Select-String -Path $ApplyFFUFile -Pattern $ShareName -SimpleMatch -quiet) ) {
         $DefaultPath = 'PLACEHOLDERPATH'
-        Write-host $DefaultPath
-        Write-host $ShareName
         (Get-Content -Path $ApplyFFUFile -Raw) -replace "$DefaultPath", "$ShareName" | Set-Content -Path $ApplyFFUFile -Force -Verbose
    }
      
